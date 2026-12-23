@@ -27,27 +27,36 @@ title: Start
     {% endif %}
 
     <section id="archiv" class="archive">
-      <div class="section-head"><div><h2>Zum Weiterdenken.</h2><p class="sub">Alle Sonntagsfragen im Archiv.</p></div></div>
-      <div class="toolbar">
-        <div class="filters" role="group" aria-label="Themen filtern">
-          <button class="filter active" data-category="Alle" aria-pressed="true">Alle</button>
-          {% assign topics = site.posts | map: "topic" | compact | uniq | sort %}
-          {% for topic in topics %}
-          <button class="filter" data-category="{{ topic | escape }}" aria-pressed="false">{{ topic | escape }}</button>
-          {% endfor %}
-        </div>
-        <label class="search"><input id="search" type="search" placeholder="Artikel suchen" aria-label="Artikel suchen"></label>
+  <div class="section-head">
+    <div>
+      <h2>Zum Weiterdenken.</h2>
+      <p class="sub">Alle Sonntagsfragen im Archiv.</p>
+    </div>
+  </div>
+
+  <div class="archive-list">
+    {% for post in site.posts %}
+
+    <a class="archive-entry" href="{{ post.url | relative_url }}">
+
+      {% if post.image %}
+      <img src="{{ post.image | relative_url }}"
+           alt="{{ post.image_alt | default: post.title | escape }}"
+           loading="lazy">
+      {% else %}
+      <div class="archive-placeholder"></div>
+      {% endif %}
+
+      <div class="archive-text">
+        <h3>{{ post.title | escape }}</h3>
+        <p>{% include date.html date=post.date %}</p>
       </div>
-      <div class="articles" id="articles">
-        {% for post in site.posts %}
-        <a class="article-row" data-category="{{ post.topic | escape }}" href="{{ post.url | relative_url }}">
-          <span class="row-tag">{{ post.topic | escape }}</span>
-          <div><h3 class="row-title">{{ post.title | escape }}</h3><p class="row-desc">{{ post.summary | escape }}</p></div>
-<div class="row-time">{{ post.content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 }} Min.<br>{% include date.html date=post.date %}</div>
-</a>        {% endfor %}
-        <p class="empty" id="no-results" {% if site.posts.size > 0 %}hidden{% endif %} role="status">Keine passenden Artikel gefunden.</p>
-      </div>
-    </section>
+
+    </a>
+
+    {% endfor %}
+  </div>
+</section>
   </div>
   <section class="about" id="ueber">
     <div class="wrap about-grid">

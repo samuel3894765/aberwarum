@@ -36,3 +36,74 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:13px;color:var(
 .image-credit{margin:-25px 0 30px;color:var(--muted);font-size:13px;text-align:center}
 .demo-note{font-size:14px;color:var(--muted)}
 @media(max-width:650px){.hero.no-image .hero-copy{padding:28px 24px 30px}}
+/* Grünes Fragezeichen im Footer */
+
+.footer-logo span {
+  color: #638970;
+}
+
+
+/* Neues Artikelarchiv */
+
+.archive-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.archive-entry {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.archive-entry img,
+.archive-placeholder {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #e7eee3;
+}
+
+.archive-text {
+  padding: 22px;
+}
+
+.archive-text h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+.archive-text p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 0;
+}
+
+.archive-entry:hover {
+  transform: translateY(-4px);
+}
+
+
+/* Darstellung auf Tablets */
+
+@media (max-width: 900px) {
+  .archive-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* Darstellung auf Smartphones */
+
+@media (max-width: 550px) {
+  .archive-list {
+    grid-template-columns: 1fr;
+  }
+}
