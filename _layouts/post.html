@@ -5,7 +5,7 @@ layout: default
   <a class="back" href="{{ '/' | relative_url }}#archiv">Zurück zum Archiv</a>
   <article>
     <div class="reader-head">
-      <p class="eyebrow">{{ page.topic | escape }} · Sonntagsfrage{% if page.demo %} · Beispielartikel{% endif %}</p>
+      Die Sonntagsfrage{% if page.show_topic == true %} · {{ page.topic }}{% endif %}
       <h1>{{ page.title | escape }}</h1>
       {% if page.lead %}<p class="reader-lead">{{ page.lead | escape }}</p>{% endif %}
       <p class="meta"><span>{% include date.html date=page.date %}</span><span>{{ content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 }} Min. Lesezeit</span></p>
