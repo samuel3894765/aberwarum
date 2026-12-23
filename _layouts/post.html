@@ -8,7 +8,7 @@ layout: default
       <p class="eyebrow">{{ page.topic | escape }} · Sonntagsfrage{% if page.demo %} · Beispielartikel{% endif %}</p>
       <h1>{{ page.title | escape }}</h1>
       {% if page.lead %}<p class="reader-lead">{{ page.lead | escape }}</p>{% endif %}
-      <p class="meta"><span>{% include date.html date=page.date %}</span>{% if page.reading_time %}<span>{{ page.reading_time | escape }} Lesezeit</span>{% endif %}</p>
+      <p class="meta"><span>{% include date.html date=page.date %}</span><span>{{ content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 }} Min. Lesezeit</span></p>
     </div>
     {% if page.image %}
     <img class="reader-img" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}">

@@ -19,7 +19,8 @@ title: Start
         <p class="eyebrow">Die Sonntagsfrage · {{ featured.topic | escape }}{% if featured.demo %} · Beispielartikel{% endif %}</p>
         <h2 id="featured-title">{{ featured.title | escape }}</h2>
         <p class="desc">{{ featured.summary | escape }}</p>
-        <p class="meta"><span>{% include date.html date=featured.date %}</span>{% if featured.reading_time %}<span>{{ featured.reading_time | escape }} Lesezeit</span>{% endif %}</p>
+        <p class="meta"><span>{% include date.html date=featured.date %}</span><span>{{ featured.content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 }} Min. Lesezeit</span></p>
+    
         <a class="primary" href="{{ featured.url | relative_url }}">Artikel lesen</a>
       </div>
     </section>
@@ -42,9 +43,8 @@ title: Start
         <a class="article-row" data-category="{{ post.topic | escape }}" href="{{ post.url | relative_url }}">
           <span class="row-tag">{{ post.topic | escape }}</span>
           <div><h3 class="row-title">{{ post.title | escape }}</h3><p class="row-desc">{{ post.summary | escape }}</p></div>
-          <div class="row-time">{% if post.reading_time %}{{ post.reading_time | escape }}<br>{% endif %}{% include date.html date=post.date %}</div>
-        </a>
-        {% endfor %}
+<div class="row-time">{{ post.content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 }} Min.<br>{% include date.html date=post.date %}</div>
+</a>        {% endfor %}
         <p class="empty" id="no-results" {% if site.posts.size > 0 %}hidden{% endif %} role="status">Keine passenden Artikel gefunden.</p>
       </div>
     </section>
