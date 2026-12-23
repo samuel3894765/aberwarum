@@ -1,5 +1,5 @@
 ---
-title: "Was sind Ebbe und Flut? Und wie entstehen sie?"
+title: "Warum sich der Mond entfernt und unsere Tage länger werden"
 topic: "Erde & Weltall"
 summary: "Warum der Mond unsere Meere bewegt – und was das damit zu tun hat, dass unsere Tage immer länger werden."
 lead: >-
@@ -37,7 +37,7 @@ Im Zentrum, also Punkt Z, sind die beiden Kräfte gleich gross. Bei Punkt A ist 
 
 <div class="aw-note"><strong>In Wirklichkeit ist es etwas komplizierter.</strong><p>Auch die Sonne trägt zu den Gezeiten bei. Kontinente, Meerestiefen und die Form einer Küste beeinflussen, wann und wie stark sie auftreten.</p></div>
 
-## Ein Mond auf Abstand
+## Mehr Abstand, mehr Zeit
 
 Jetzt verstehst du die Gezeiten, aber vielleicht könnte ich dich noch überraschen, wenn ich dir sage, dass der Mond sich jedes Jahr weiter weg von der Erde entfernt. Wieso das? Die Entstehung von dem Wasserhügel ist immer ein wenig verspätet mit der Position des Mondes. Das liegt daran, dass die Erde sich schneller um ihre eigene Achse dreht, als dass sich der Mond um das Baryzentrum dreht. Dadurch wird die Erde ein wenig gebremst vom Mond, weil der Mond die grössere Masse zu sich selbst ziehen will. Das sieht man gut auf diesem Bild.
 
@@ -46,6 +46,18 @@ Jetzt verstehst du die Gezeiten, aber vielleicht könnte ich dich noch überrasc
 Ein wichtiger Grundsatz der Natur ist, dass Energie nie verloren geht. Das heisst, während die Erde an Energie verliert, gewinnt der Mond an Energie. Das führt dazu, dass der Mond sich jedes Jahr um etwa 38 Millimeter von der Erde entfernt. Dieses Zurückziehen hat noch einen Effekt. Unser Tag ist 24 Stunden lang, weil es so lange geht, bis die Erde sich um ihre eigene Achse gedreht hat. Aber da wir jetzt wissen, dass der Mond die Erde bremst und zurückzieht, wissen wir jetzt auch, dass unsere Tage länger werden, und zwar 24 Mikrosekunden pro Jahr.
 
 <div class="aw-stat"><div class="aw-stat-num">38 <em>mm</em></div><div><strong>pro Jahr</strong><p>Das führt dazu, dass der Mond sich jedes Jahr um etwa 38 Millimeter von der Erde entfernt.</p></div></div>
+
+<div class="aw-stat">
+  <div class="aw-stat-num">24 <em>µs</em></div>
+  <div>
+    <strong>Mikrosekunden pro Jahr</strong>
+    <p>Um so viel werden unsere Tage durch die Gezeitenreibung länger.</p>
+  </div>
+</div>
+
+<p style="font-size: 13px; color: #758077;">
+  Beide Angaben sind Näherungswerte.
+</p>
 
 ## Quellen
 
