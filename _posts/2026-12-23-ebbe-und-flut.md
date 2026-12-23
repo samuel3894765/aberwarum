@@ -39,7 +39,7 @@ Im Zentrum, also Punkt Z, sind die beiden Kräfte gleich gross. Bei Punkt A ist 
 
 ## Mehr Abstand, mehr Zeit
 
-Jetzt verstehst du die Gezeiten, aber vielleicht könnte ich dich noch überraschen, wenn ich dir sage, dass der Mond sich jedes Jahr weiter weg von der Erde entfernt. Wieso das? Die Entstehung von dem Wasserhügel ist immer ein wenig verspätet mit der Position des Mondes. Das liegt daran, dass die Erde sich schneller um ihre eigene Achse dreht, als dass sich der Mond um das Baryzentrum dreht. Dadurch wird die Erde ein wenig gebremst vom Mond, weil der Mond die grössere Masse zu sich selbst ziehen will. Das sieht man gut auf diesem Bild.
+Jetzt verstehst du die Gezeiten, aber vielleicht könnte ich dich noch überraschen, wenn ich dir sage, dass der Mond sich jedes Jahr weiter weg von der Erde entfernt. Wieso das? Die Entstehung von dem Wasserhügel ist immer ein wenig verspätet mit der Position des Mondes. Das liegt daran, dass die Erde sich schneller um ihre eigene Achse dreht, als dass sich der Mond um das Baryzentrum dreht. Dadurch wird die Erde ein wenig gebremst vom Mond, weil der Mond die grössere Masse zu sich selbst ziehen will. Das sieht man gut auf diesem Bild. Man kann sich den Mond als Fussballer vorstellen, der von der Erde überholt wird, ihn dann aber zurückzieht und dadurch selber schneller wird.
 
 <figure class="aw-figure aw-dark"><div class="aw-graphic-head"><span>Gezeitenreibung</span><small>Vereinfachtes Modell</small></div><canvas data-type="friction" role="img" aria-label="In Richtung der Erdrotation verschobene Flutberge übertragen Drehimpuls auf die Mondbahn."></canvas><figcaption>Die Erde verliert Rotationsdrehimpuls, während der Mond Bahndrehimpuls gewinnt und seine Umlaufbahn wächst.</figcaption></figure>
 
