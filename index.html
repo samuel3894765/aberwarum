@@ -16,7 +16,7 @@ title: Start
       <div class="hero-image"><img src="{{ featured.image | relative_url }}" alt="{{ featured.image_alt | default: featured.title | escape }}"></div>
       {% endif %}
       <div class="hero-copy">
-        <p class="eyebrow">Die Sonntagsfrage · {{ featured.topic | escape }}{% if featured.demo %} · Beispielartikel{% endif %}</p>
+        <p class="eyebrow">Die Sonntagsfrage</p>
         <h2 id="featured-title">{{ featured.title | escape }}</h2>
         <p class="desc">{{ featured.summary | escape }}</p>
         <p class="meta"><span>{% include date.html date=featured.date %}</span><span>{{ featured.content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 }} Min. Lesezeit</span></p>
