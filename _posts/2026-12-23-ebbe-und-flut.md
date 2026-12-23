@@ -3,7 +3,7 @@ title: "Was sind Ebbe und Flut? Und wie entstehen sie?"
 topic: "Erde & Weltall"
 summary: "Warum der Mond unsere Meere bewegt – und was das damit zu tun hat, dass unsere Tage immer länger werden."
 lead: >-
-  Ebbe und Flut sind Begriffe, mit denen man schon früh in Kontakt kommt. Wenn man einen Tag am Strand verbringt, ist es unmöglich, sie nicht zu bemerken. Mal muss man 20 Meter vom Liegestuhl ins Wasser laufen und dann später fünfmal so weit. Wenn man jedoch dann jemanden fragt, wieso das so ist, sagen die Leute meistens, das habe was mit dem Mond zu tun. Doch was genau hat es mit dem Mond zu tun? Und was haben die Gezeiten sonst noch für einen Einfluss?
+  Ebbe und Flut sind Begriffe, mit denen man schon früh in Kontakt kommt. Wenn man einen Tag am Strand verbringt, ist es unmöglich, sie nicht zu bemerken. Mal muss man 20 Meter vom Liegestuhl ins Wasser laufen und dann später fünfmal so weit. Wenn man jedoch dann jemanden fragt, wieso das so ist, sagen die Leute meistens, das habe irgendwas mit dem Mond zu tun. Doch was genau hat es mit dem Mond zu tun? Und was haben die Gezeiten sonst noch für einen Einfluss?
 image: /assets/images/ebbe-flut.jpg
 image_alt: "Luftaufnahme einer Küste mit verzweigten Gezeitenrinnen und offenem Meer"
 image_credit: "KI-generierte Illustration"
