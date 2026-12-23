@@ -1,0 +1,25 @@
+---
+layout: default
+---
+<main class="wrap reading">
+  <a class="back" href="{{ '/' | relative_url }}#archiv">Zurück zum Archiv</a>
+  <article>
+    <div class="reader-head">
+      <p class="eyebrow">{{ page.topic | escape }} · Sonntagsfrage{% if page.demo %} · Beispielartikel{% endif %}</p>
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.lead %}<p class="reader-lead">{{ page.lead | escape }}</p>{% endif %}
+      <p class="meta"><span>{% include date.html date=page.date %}</span>{% if page.reading_time %}<span>{{ page.reading_time | escape }} Lesezeit</span>{% endif %}</p>
+    </div>
+    {% if page.image %}
+    <img class="reader-img" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}">
+    {% if page.image_credit %}<p class="image-credit">{{ page.image_credit | escape }}</p>{% endif %}
+    {% endif %}
+    <div class="reader-body">
+      {{ content }}
+      <div class="reader-end">
+        <a href="{{ '/' | relative_url }}#archiv">Weitere Fragen entdecken</a>
+        <button id="copy" type="button">Link kopieren</button>
+      </div>
+    </div>
+  </article>
+</main>

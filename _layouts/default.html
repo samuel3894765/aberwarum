@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.summary | default: site.description | escape }}">
+  <meta name="theme-color" content="#f8f9f5">
+  <title>{% if page.title and page.layout == 'post' %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}{% unless page.layout == 'post' %} — Die Erde verstehen.{% endunless %}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+</head>
+<body>
+<header>
+  <div class="wrap header-row">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="aberwarum? Startseite">aberwarum<span>?</span></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="{{ '/' | relative_url }}" id="nav-home" {% unless page.layout == 'post' %}class="active" aria-current="page"{% endunless %}>Start</a>
+      <a href="{{ '/' | relative_url }}#archiv" id="nav-archive" {% if page.layout == 'post' %}class="active"{% endif %}>Archiv</a>
+      <a href="{{ '/' | relative_url }}#ueber" id="nav-about">Über mich</a>
+    </nav>
+    <div class="edition">Jeden Sonntag neu</div>
+  </div>
+</header>
+{{ content }}
+<footer>
+  <div class="wrap footer-row">
+    <a class="footer-logo" href="{{ '/' | relative_url }}">aberwarum?</a>
+    <span>Ein persönliches Projekt für Wissenschaftskommunikation.</span>
+  </div>
+</footer>
+</body>
+</html>

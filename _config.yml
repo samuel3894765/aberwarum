@@ -1,0 +1,18 @@
+title: "aberwarum?"
+description: "Eine Frage. Jeden Sonntag. Über unsere Erde und ihr Klima – einfach erklärt."
+lang: de-CH
+timezone: Europe/Zurich
+markdown: kramdown
+permalink: /artikel/:year-:month-:day-:title/
+future: false
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
+  - ARTIKEL-VORLAGE.md
+  - Gemfile
+  - Gemfile.lock

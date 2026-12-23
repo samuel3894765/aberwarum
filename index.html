@@ -1,0 +1,61 @@
+---
+layout: default
+title: Start
+---
+<main id="home">
+  <div class="wrap">
+    <section class="intro">
+      <h1>Die Erde <em>verstehen.</em></h1>
+      <p>Eine Frage. Jeden Sonntag.<br>Über unsere Erde und ihr Klima – einfach erklärt.</p>
+    </section>
+
+    {% assign featured = site.posts.first %}
+    {% if featured %}
+    <section class="hero{% unless featured.image %} no-image{% endunless %}" aria-labelledby="featured-title">
+      {% if featured.image %}
+      <div class="hero-image"><img src="{{ featured.image | relative_url }}" alt="{{ featured.image_alt | default: featured.title | escape }}"></div>
+      {% endif %}
+      <div class="hero-copy">
+        <p class="eyebrow">Die Sonntagsfrage · {{ featured.topic | escape }}{% if featured.demo %} · Beispielartikel{% endif %}</p>
+        <h2 id="featured-title">{{ featured.title | escape }}</h2>
+        <p class="desc">{{ featured.summary | escape }}</p>
+        <p class="meta"><span>{% include date.html date=featured.date %}</span>{% if featured.reading_time %}<span>{{ featured.reading_time | escape }} Lesezeit</span>{% endif %}</p>
+        <a class="primary" href="{{ featured.url | relative_url }}">Artikel lesen</a>
+      </div>
+    </section>
+    {% endif %}
+
+    <section id="archiv" class="archive">
+      <div class="section-head"><div><h2>Zum Weiterdenken.</h2><p class="sub">Alle Sonntagsfragen im Archiv.</p></div></div>
+      <div class="toolbar">
+        <div class="filters" role="group" aria-label="Themen filtern">
+          <button class="filter active" data-category="Alle" aria-pressed="true">Alle</button>
+          {% assign topics = site.posts | map: "topic" | compact | uniq | sort %}
+          {% for topic in topics %}
+          <button class="filter" data-category="{{ topic | escape }}" aria-pressed="false">{{ topic | escape }}</button>
+          {% endfor %}
+        </div>
+        <label class="search"><input id="search" type="search" placeholder="Artikel suchen" aria-label="Artikel suchen"></label>
+      </div>
+      <div class="articles" id="articles">
+        {% for post in site.posts %}
+        <a class="article-row" data-category="{{ post.topic | escape }}" href="{{ post.url | relative_url }}">
+          <span class="row-tag">{{ post.topic | escape }}</span>
+          <div><h3 class="row-title">{{ post.title | escape }}</h3><p class="row-desc">{{ post.summary | escape }}</p></div>
+          <div class="row-time">{% if post.reading_time %}{{ post.reading_time | escape }}<br>{% endif %}{% include date.html date=post.date %}</div>
+        </a>
+        {% endfor %}
+        <p class="empty" id="no-results" {% if site.posts.size > 0 %}hidden{% endif %} role="status">Keine passenden Artikel gefunden.</p>
+      </div>
+    </section>
+  </div>
+  <section class="about" id="ueber">
+    <div class="wrap about-grid">
+      <h2>Aus Neugier<br>entstanden.</h2>
+      <div>
+        <p>Die Welt steckt voller Fragen, die wir uns selten stellen. Ich studiere Erd- und Klimawissenschaften an der ETH Zürich und möchte das, was ich dabei lerne, verständlich mit dir teilen. Ohne Fachjargon, aber mit Freude an der Wissenschaft.</p>
+        <p class="author">Samuel Lapidoth</p>
+      </div>
+    </div>
+  </section>
+</main>
