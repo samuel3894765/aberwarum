@@ -1,5 +1,5 @@
 title: "weltklar."
-description: "Eine Frage. Jeden Sonntag. Über unsere Erde und ihr Klima – einfach erklärt."
+description: "Ein unabhängiges Wissenschaftsprojekt über die Erde, das Klima und die Natur. Wissenschaft verständlich erklärt von Samuel Lapidoth."
 lang: de-CH
 timezone: Europe/Zurich
 markdown: kramdown
@@ -16,3 +16,9 @@ exclude:
   - ARTIKEL-VORLAGE.md
   - Gemfile
   - Gemfile.lock
+
+url: "https://weltklar.ch"
+baseurl: ""
+
+plugins:
+  - jekyll-sitemap
