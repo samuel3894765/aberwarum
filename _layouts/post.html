@@ -15,8 +15,15 @@ layout: default
     {% if page.image_credit %}<p class="image-credit">{{ page.image_credit | escape }}</p>{% endif %}
     {% endif %}
     <div class="reader-body">
-      {{ content }}
+      {% assign parts = content | split: '<!-- quellen -->' %}
+
+{{ parts[0] }}
+
 <p class="article-signoff">Alles <span>klar?</span></p>
+
+{% if parts.size > 1 %}
+  {{ parts[1] }}
+{% endif %}
 
 <p class="article-disclaimer">
   Die Artikel vermitteln wissenschaftliche Zusammenhänge in vereinfachter Form und konzentrieren sich dabei auf das Wesentliche. Hinweise und fachliche Ergänzungen sind jederzeit willkommen.
