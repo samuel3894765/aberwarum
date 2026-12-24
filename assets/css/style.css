@@ -282,3 +282,38 @@ html[data-theme="dark"] .article-disclaimer {
     bottom: 5px;
   }
 }
+/* Vollständige Anpassung der Artikelansicht */
+
+html[data-theme="dark"] .article-signoff {
+  color: var(--ink);
+}
+
+html[data-theme="dark"] .aw-figure,
+html[data-theme="dark"] .aw-note,
+html[data-theme="dark"] .aw-stat {
+  --green: #91b59a;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .aw-figure,
+html[data-theme="dark"] .aw-note {
+  background: #223129;
+}
+
+html[data-theme="dark"] .aw-dark {
+  background: #192a27;
+}
+
+html[data-theme="dark"] .aw-graphic-head small,
+html[data-theme="dark"] .aw-scenario h3,
+html[data-theme="dark"] .aw-scenario p,
+html[data-theme="dark"] .aw-legend,
+html[data-theme="dark"] .aw-figure figcaption {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .aw-scenario,
+html[data-theme="dark"] .aw-figure figcaption {
+  border-color: var(--line);
+}

@@ -6,7 +6,41 @@
   <meta name="description" content="{{ page.summary | default: site.description | escape }}">
   <meta name="theme-color" content="#f8f9f5">
   <title>{% if page.title and page.layout == 'post' %}{{ page.title | escape }} — {% endif %}{{ site.title | escape }}{% unless page.layout == 'post' %} — Die Erde verstehen.{% endunless %}</title>
-  <script src="{{ '/assets/js/theme.js' | relative_url }}"></script>
+  <script>
+  const root = document.documentElement;
+
+  try {
+    root.dataset.theme =
+      localStorage.getItem("weltklar-theme") || "light";
+  } catch (e) {
+    root.dataset.theme = "light";
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("theme-toggle");
+    if (!button) return;
+
+    function updateButton() {
+      button.setAttribute(
+        "aria-pressed",
+        String(root.dataset.theme === "dark")
+      );
+    }
+
+    updateButton();
+
+    button.addEventListener("click", () => {
+      root.dataset.theme =
+        root.dataset.theme === "dark" ? "light" : "dark";
+
+      try {
+        localStorage.setItem("weltklar-theme", root.dataset.theme);
+      } catch (e) {}
+
+      updateButton();
+    });
+  });
+</script>
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
 </head>
