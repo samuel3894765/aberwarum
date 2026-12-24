@@ -1,5 +1,37 @@
 <!DOCTYPE html>
 <html lang="de-CH">
+  {% if page.layout == 'post' %}
+  {% assign share_title = page.title %}
+  {% assign share_image = page.image %}
+  {% assign share_alt = page.image_alt %}
+  {% assign share_type = 'article' %}
+{% else %}
+  {% assign share_title = 'weltklar. – Die Erde verstehen.' %}
+  {% assign share_image = site.posts.first.image %}
+  {% assign share_alt = site.posts.first.image_alt %}
+  {% assign share_type = 'website' %}
+{% endif %}
+
+{% assign share_description = page.summary | default: site.description %}
+
+<meta property="og:site_name" content="weltklar.">
+<meta property="og:locale" content="de_CH">
+<meta property="og:type" content="{{ share_type }}">
+<meta property="og:title" content="{{ share_title | escape }}">
+<meta property="og:description" content="{{ share_description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+
+{% if share_image %}
+<meta property="og:image" content="{{ share_image | absolute_url }}">
+<meta property="og:image:alt" content="{{ share_alt | default: share_title | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ share_image | absolute_url }}">
+{% else %}
+<meta name="twitter:card" content="summary">
+{% endif %}
+
+<meta name="twitter:title" content="{{ share_title | escape }}">
+<meta name="twitter:description" content="{{ share_description | escape }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
