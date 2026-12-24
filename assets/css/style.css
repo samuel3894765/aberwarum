@@ -149,3 +149,136 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:13px;color:var(
 #kontakt {
   scroll-margin-top: 100px;
 }
+/* Farbschema-Umschalter */
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  background: var(--light);
+  flex-shrink: 0;
+}
+
+.theme-toggle span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  color: var(--muted);
+  transition: background .2s, color .2s;
+}
+
+.theme-toggle svg {
+  width: 16px;
+  height: 16px;
+}
+
+.theme-toggle .theme-sun {
+  background: white;
+  color: #638970;
+}
+
+html[data-theme="dark"] .theme-sun {
+  background: transparent;
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .theme-moon {
+  background: #638970;
+  color: white;
+}
+
+
+/* Dark Mode */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #121614;
+  --ink: #e8eee8;
+  --muted: #a4b0a7;
+  --line: #343e37;
+  --green: #91b59a;
+  --light: #28382f;
+  --white: #1d2721;
+}
+
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .about,
+html[data-theme="dark"] .takeaway,
+html[data-theme="dark"] .reader-body blockquote {
+  background: #223129;
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .archive-entry {
+  background: #1c2520;
+  border-color: var(--line);
+}
+
+html[data-theme="dark"] .archive-placeholder {
+  background: #28382f;
+}
+
+html[data-theme="dark"] .hero-copy .desc,
+html[data-theme="dark"] .about p,
+html[data-theme="dark"] .reader-lead,
+html[data-theme="dark"] .meta,
+html[data-theme="dark"] .archive-text p,
+html[data-theme="dark"] .article-disclaimer,
+html[data-theme="dark"] .image-credit {
+  color: var(--muted);
+}
+
+html[data-theme="dark"] .primary {
+  background: #315d44;
+  color: #fff;
+}
+
+html[data-theme="dark"] .primary:hover {
+  background: #427555;
+}
+
+html[data-theme="dark"] .intro h1 em,
+html[data-theme="dark"] .logo span,
+html[data-theme="dark"] .footer-logo span,
+html[data-theme="dark"] .article-signoff span,
+html[data-theme="dark"] .article-contact a,
+html[data-theme="dark"] .contact-section a {
+  color: #91b59a;
+}
+
+html[data-theme="dark"] .contact-section,
+html[data-theme="dark"] .article-disclaimer {
+  border-color: var(--line);
+}
+
+
+/* Navigation auf kleinen Bildschirmen */
+
+@media (max-width: 540px) {
+  .header-row {
+    flex-wrap: wrap;
+    padding: 16px 0;
+    gap: 8px;
+  }
+
+  nav {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  nav a {
+    padding: 12px 0;
+  }
+
+  nav a.active:after {
+    bottom: 5px;
+  }
+}

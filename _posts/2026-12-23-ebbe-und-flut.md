@@ -62,7 +62,7 @@ Ein wichtiger Grundsatz der Natur ist, dass Energie nie verloren geht. Das heiss
   <strong>In Wirklichkeit ist es etwas komplizierter.</strong>
   <p>Die Gezeitenreibung ist zwar die Hauptursache für die langfristige Verlangsamung der Erdrotation, jedoch nicht der einzige Faktor, der die Länge unserer Tage beeinflusst. Auch atmosphärische Strömungen, Meeresströmungen und Massenverlagerungen auf der Erde können die Erdrotation beschleunigen oder verlangsamen.</p>
 </div>
-Letzter Absatz deines Artikels.
+
 
 <!-- quellen -->
 
