@@ -6,7 +6,7 @@ title: Start
   <div class="wrap">
     <section class="intro">
       <h1>Komplexe Welt.<br><em>Einfache Worte.</em></h1>
-      <p>Jeden Sonntag eine verständliche Antwort auf eine komplexe Frage.</p>
+      <p>Wissenschaft verständlich und für alle zugänglich..</p>
     </section>
 
     {% assign featured = site.posts.first %}
@@ -16,7 +16,7 @@ title: Start
       <div class="hero-image"><img src="{{ featured.image | relative_url }}" alt="{{ featured.image_alt | default: featured.title | escape }}"></div>
       {% endif %}
       <div class="hero-copy">
-        <p class="eyebrow">Die Sonntagsfrage</p>
+        <p class="eyebrow">Die aktuelle Frage</p>
         <h2 id="featured-title">{{ featured.title | escape }}</h2>
         <p class="desc">{{ featured.summary | escape }}</p>
         <p class="meta"><span>{% include date.html date=featured.date %}</span><span>{{ featured.content | strip_html | number_of_words | plus: 199 | divided_by: 200 | at_least: 1 }} Min. Lesezeit</span></p>
@@ -30,7 +30,7 @@ title: Start
   <div class="section-head">
     <div>
       <h2>Zum Weiterdenken.</h2>
-      <p class="sub">Alle Sonntagsfragen im Archiv.</p>
+      <p class="sub">Alle Artikel im Überblick.</p>
     </div>
   </div>
 
