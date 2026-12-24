@@ -35,8 +35,107 @@ layout: default
 </div>
       <div class="reader-end">
         <a href="{{ '/' | relative_url }}#archiv">Weitere Fragen entdecken</a>
-        <button id="copy" type="button">Link kopieren</button>
+        <div class="share-wrap">
+
+  <button id="share-toggle" class="share-button"
+          type="button" aria-expanded="false"
+          aria-controls="share-menu">
+    <svg viewBox="0 0 24 24" fill="none"
+         stroke="currentColor" stroke-width="1.6"
+         stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 16V3M7 8l5-5 5 5"/>
+      <path d="M5 12v8h14v-8"/>
+    </svg>
+    Teilen
+  </button>
+
+  <div id="share-menu" class="share-menu" hidden>
+    <p class="share-label">Artikel teilen</p>
+
+    <a id="share-whatsapp" target="_blank"
+       rel="noopener noreferrer">WhatsApp</a>
+
+    <a id="share-linkedin" target="_blank"
+       rel="noopener noreferrer">LinkedIn</a>
+
+    <a id="share-email">E-Mail</a>
+
+    <div class="share-divider"></div>
+
+    <button id="share-copy" type="button">
+      Link kopieren
+    </button>
+
+    <span id="share-status" role="status"></span>
+  </div>
+
+</div>
       </div>
     </div>
   </article>
 </main>
+<script>
+(function () {
+  const button = document.getElementById("share-toggle");
+  const menu = document.getElementById("share-menu");
+  const status = document.getElementById("share-status");
+
+  const url = {{ page.url | absolute_url | jsonify }};
+  const title = {{ page.title | jsonify }};
+
+  const encodedURL = encodeURIComponent(url);
+
+  document.getElementById("share-whatsapp").href =
+    "https://wa.me/?text=" +
+    encodeURIComponent(title + "\n" + url);
+
+  document.getElementById("share-linkedin").href =
+    "https://www.linkedin.com/sharing/share-offsite/?url=" +
+    encodedURL;
+
+  document.getElementById("share-email").href =
+    "mailto:?subject=" + encodeURIComponent(title) +
+    "&body=" + encodedURL;
+
+  function setMenu(open) {
+    menu.hidden = !open;
+    button.setAttribute("aria-expanded", String(open));
+  }
+
+  button.addEventListener("click", async function () {
+    if (navigator.share) {
+      try {
+        await navigator.share({ title, url });
+        return;
+      } catch (error) {
+        if (error.name === "AbortError") return;
+      }
+    }
+
+    setMenu(menu.hidden);
+  });
+
+  document.getElementById("share-copy")
+    .addEventListener("click", async function () {
+      try {
+        await navigator.clipboard.writeText(url);
+        status.textContent = "Link kopiert!";
+      } catch (error) {
+        window.prompt("Artikellink kopieren:", url);
+      }
+    });
+
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".share-wrap")) {
+      setMenu(false);
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && !menu.hidden) {
+      setMenu(false);
+      button.focus();
+    }
+  });
+})();
+</script>

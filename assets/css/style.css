@@ -317,3 +317,80 @@ html[data-theme="dark"] .aw-scenario,
 html[data-theme="dark"] .aw-figure figcaption {
   border-color: var(--line);
 }
+/* Teilen-Button */
+
+.share-wrap {
+  position: relative;
+}
+
+.reader-end .share-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: transparent;
+  color: var(--ink);
+}
+
+.share-button svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* Teilen-Menü */
+
+.share-menu {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 10px);
+  width: 210px;
+  padding: 12px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.12);
+  z-index: 20;
+}
+
+.reader-body .share-label {
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 4px 9px 10px;
+}
+
+.reader-end .share-menu a,
+.reader-end .share-menu button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.reader-end .share-menu a:hover,
+.reader-end .share-menu button:hover {
+  background: var(--light);
+}
+
+.share-divider {
+  height: 1px;
+  background: var(--line);
+  margin: 5px 0;
+}
+
+#share-status {
+  display: block;
+  color: var(--green);
+  font-size: 12px;
+  padding: 0 10px;
+}
