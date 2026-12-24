@@ -12,7 +12,7 @@
 <body>
 <header>
   <div class="wrap header-row">
-    <a class="logo" href="{{ '/' | relative_url }}" aria-label="weltklar Startseite">welt<span>klar</span></a>
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="weltklar Startseite">welt<span>klar.</span></a>
     <nav aria-label="Hauptnavigation">
       <a href="{{ '/' | relative_url }}" id="nav-home" {% unless page.layout == 'post' %}class="active" aria-current="page"{% endunless %}>Start</a>
       <a href="{{ '/' | relative_url }}#archiv" id="nav-archive" {% if page.layout == 'post' %}class="active"{% endif %}>Archiv</a>
@@ -24,7 +24,7 @@
 {{ content }}
 <footer>
   <div class="wrap footer-row">
-    <a class="footer-logo" href="{{ '/' | relative_url }}">welt<span>klar</span></a>
+    <a class="footer-logo" href="{{ '/' | relative_url }}">welt<span>klar.</span></a>
     <span>Ein persönliches Projekt für Wissenschaftskommunikation.</span>
   </div>
 </footer>

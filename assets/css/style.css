@@ -107,3 +107,13 @@ footer{border-top:1px solid var(--line);padding:30px 0;font-size:13px;color:var(
     grid-template-columns: 1fr;
   }
 }
+.article-signoff {
+  font-size: 26px;
+  font-weight: 700;
+  color: #172e27;
+  margin: 40px 0 30px;
+}
+
+.article-signoff span {
+  color: #638970;
+}
