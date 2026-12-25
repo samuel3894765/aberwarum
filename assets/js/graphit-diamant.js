@@ -54,7 +54,6 @@ for(const m of models){
  const done=e=>{if(pointer===e.pointerId){pointer=null;m.el.classList.remove("gd-dragging");}};
  m.el.addEventListener("pointerup",done);m.el.addEventListener("pointercancel",done);m.el.addEventListener("lostpointercapture",done);
  m.el.addEventListener("keydown",e=>{if(!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(e.key))return;e.preventDefault();if(e.key==="ArrowLeft")m.ry-=.14;if(e.key==="ArrowRight")m.ry+=.14;if(e.key==="ArrowUp")m.rx-=.14;if(e.key==="ArrowDown")m.rx+=.14;drawModel(m)});
- document.querySelector('[data-gd-reset="'+m.type+'"]').addEventListener("click",()=>{[m.rx,m.ry,m.rz]=m.start;drawModel(m);});
  new ResizeObserver(()=>drawModel(m)).observe(m.el);
 }
 const pressure=$("pressure"),temp=$("temp"),phase=$("phase-chart"),phaseG=$("phase-content");

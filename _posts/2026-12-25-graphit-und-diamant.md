@@ -43,12 +43,12 @@ Die Kristallstruktur eines Minerals beschreibt die räumliche Anordnung seiner A
     <div class="gd-model">
       <div class="gd-model-title"><span class="gd-model-dot gd-graphite-dot"></span><strong>Graphit</strong></div>
       <canvas id="gd-graphite" aria-label="Drehbares Modell der Graphitstruktur, bestehend aus hexagonalen Schichten" tabindex="0"></canvas>
-      <div class="gd-model-bottom"><span>meistens hexagonales System</span><button class="gd-reset-model" data-gd-reset="graphite" aria-label="Graphitmodell zurücksetzen">↺</button></div>
+      <div class="gd-model-bottom"><span>meistens hexagonales System</span></div>
     </div>
     <div class="gd-model">
       <div class="gd-model-title"><span class="gd-model-dot gd-diamond-dot"></span><strong>Diamant</strong></div>
       <canvas id="gd-diamond" aria-label="Drehbares Modell der kubischen Diamantstruktur mit tetraedrischen Bindungen" tabindex="0"></canvas>
-      <div class="gd-model-bottom"><span>kubisches System</span><button class="gd-reset-model" data-gd-reset="diamond" aria-label="Diamantmodell zurücksetzen">↺</button></div>
+      <div class="gd-model-bottom"><span>kubisches System</span></div>
     </div>
   </div>
   <div class="gd-legend"><span><i class="gd-legend-key gd-atom"></i>Kohlenstoffatom</span><span><i class="gd-legend-key gd-bond"></i>Kovalente Bindung</span></div>
