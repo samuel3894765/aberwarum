@@ -16,7 +16,7 @@ Graphit und Diamant sind beide Minerale, doch was ist überhaupt ein Mineral? Ei
 
 Graphit kennt ihr vom Bleistift und den Diamanten von Schmuck oder zumindest von Schmuck, der in Filmen vorkommt. Die beiden Minerale sind vom Aussehen und den meisten Eigenschaften her komplett verschieden und doch lüge ich nicht, wenn ich sage, dass sie aus genau demselben Element bestehen, nämlich Kohlenstoff («C» im Periodensystem). Diese gemeinsame Eigenschaft bleibt jedoch eine der wenigen.
 
-In der Mineralogie redet man von der Mohs’schen Härteskala, wenn man die Härte eines Minerals beschreibt. Diese Skala geht von eins bis zehn. Auf dieser Skala liegt Diamant bei der Zehn und Graphit zwischen eins und zwei. Das härteste Mineral und eines der weichsten Minerale haben also die gleiche chemische Zusammensetzung. Die Härte eines Minerals beschreibt, wie leicht es sich ritzen lässt. Doch auch der Wert ist so verschieden, wie man es sich nur vorstellen kann. Während Schmuckdiamanten teuer sein können, werden unzählige Bleistifte jeden Tag verkauft oder sogar verschenkt.
+In der Mineralogie redet man von der Mohs’schen Härteskala, wenn man die Härte eines Minerals beschreibt. Diese Skala geht von eins bis zehn. Auf dieser Skala liegt Diamant bei der Zehn und Graphit zwischen eins und zwei. Das härteste Mineral und eines der weichsten Minerale haben also die gleiche chemische Zusammensetzung. Die Härte eines Minerals beschreibt, wie leicht es sich ritzen lässt. Doch auch der Wert ist so verschieden, wie man es sich nur vorstellen kann. Während Schmuckdiamanten teuer sein können, werden unzählige Bleistifte jeden Tag verschenkt.
 
 
 <figure class="gd-figure gd-hardness">
