@@ -80,7 +80,7 @@ Dieses Diagramm, in der Wissenschaft P-T-Diagramm genannt (aus dem Englischen «
     <label for="gd-pressure">Druck <output id="gd-pressure-val">5,5 GPa</output><input type="range" id="gd-pressure" min="0" max="8" step=".1" value="5.5"></label>
   </div>
   <output class="gd-phase-result" id="gd-phase-result" aria-live="polite"><span class="gd-phase-indicator"></span><strong>Diamant</strong> ist unter diesen Bedingungen thermodynamisch stabil.</output>
-  <div class="gd-phase-actions"><button id="gd-surface" class="gd-chip">Erdoberfläche</button><button id="gd-mantle" class="gd-chip">Beispiel Erdmantel</button></div>
+  <div class="gd-phase-actions"><button id="gd-surface" class="gd-chip">Erdoberfläche</button><button id="gd-mantle" class="gd-chip">Erdmantel</button></div>
   <figcaption>Vereinfachtes Gleichgewichtsphasendiagramm für Graphit und Diamant; weitere Kohlenstoffphasen sind nicht dargestellt. Durchgezogen: experimentell bestimmte Phasengrenze nach Kennedy &amp; Kennedy (1976). Gestrichelt: schematische Annäherung ausserhalb des Messbereichs. </figcaption>
 </figure>
 
