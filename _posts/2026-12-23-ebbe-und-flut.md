@@ -66,10 +66,7 @@ Ein wichtiger Grundsatz der Natur ist, dass Energie nie verloren geht. Das heiss
 
 <!-- quellen -->
 
-## Quellen
 
-- Quelle 1
-- Quelle 2
 ## Quellen
 
 - ETH Zürich: Vorlesung Dynamische Erde I, HS 26 (651-3001-00L).
