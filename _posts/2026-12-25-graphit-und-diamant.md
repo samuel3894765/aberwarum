@@ -43,7 +43,7 @@ Die Kristallstruktur eines Minerals beschreibt die räumliche Anordnung seiner A
     <div class="gd-model">
       <div class="gd-model-title"><span class="gd-model-dot gd-graphite-dot"></span><strong>Graphit</strong></div>
       <canvas id="gd-graphite" aria-label="Drehbares Modell der Graphitstruktur, bestehend aus hexagonalen Schichten" tabindex="0"></canvas>
-      <div class="gd-model-bottom"><span>meistens hexagonales System</span></div>
+      <div class="gd-model-bottom"><span>hexagonales System</span></div>
     </div>
     <div class="gd-model">
       <div class="gd-model-title"><span class="gd-model-dot gd-diamond-dot"></span><strong>Diamant</strong></div>
