@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Was haben Graphit und Diamant gemeinsam?"
+title: "Diamant und Graphit. So ähnlich und doch so verschieden."
 topic: "Mineralogie"
 summary: "Graphit und Diamant bestehen beide aus Kohlenstoff. Warum ist das eine Mineral so weich und das andere so hart – und weshalb verwandelt sich ein Diamant nicht in Graphit?"
 image: /assets/images/graphit-diamant.webp
