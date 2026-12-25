@@ -119,6 +119,5 @@ Da diese Aktivierungsbarriere unter normalen Bedingungen an der Erdoberfläche k
 
 - ETH Zürich: Vorlesung Kristalle und Mineralien, HS 26 (651-3301-00L).
 - Kennedy, C. S. & Kennedy, G. C. (1976): [The equilibrium boundary between graphite and diamond](https://doi.org/10.1029/JB081i014p02467). Journal of Geophysical Research.
-- Smith, E. M. & Shigley, J. E. (2024): [The Extraordinary Backstory of Natural Diamonds](https://www.gia.edu/doc/fall-2024-diamond-reflections.pdf). Gems & Gemology.
 - Eigene Darstellungen und interaktive Grafiken, mit KI grafisch umgesetzt.
 - Titelbild: Edgar Soto / [Unsplash](https://unsplash.com/).
