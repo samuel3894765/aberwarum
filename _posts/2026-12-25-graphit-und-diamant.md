@@ -55,7 +55,7 @@ Die Kristallstruktur eines Minerals beschreibt die räumliche Anordnung seiner A
   <figcaption>Vereinfachte Ausschnitte der Kristallstrukturen. Die schwachen Wechselwirkungen zwischen den Graphitschichten sind nicht als Bindungen dargestellt. Modelle auch mit den Pfeiltasten drehbar.</figcaption>
 </figure>
 
-Wie man sieht, sind die Strukturen komplett verschieden. Das Kristallsystem von Graphit nennt man meistens hexagonales System und das Kristallsystem von Diamant nennt man kubisches System. Nicht die Kristallsysteme an sich, sondern die unterschiedliche räumliche Anordnung der Bindungen sorgt für den grossen Härteunterschied der beiden Minerale.
+Wie man sieht, sind die Strukturen komplett verschieden. Das Kristallsystem von Graphit ist (in den meisten Fällen) ein hexagonales System und das Kristallsystem von Diamant nennt man kubisches System. Nicht die Kristallsysteme an sich, sondern die unterschiedliche räumliche Anordnung der Bindungen sorgt für den grossen Härteunterschied der beiden Minerale.
 
 Was man eigentlich macht, wenn man ein Mineral ritzen oder brechen will, ist, seine Kristallstruktur zu verformen oder Bindungen zu überwinden. Die verschiedenen Atome sind miteinander verbunden. Beim Diamanten haben wir starke kovalente Bindungen in alle drei Raumrichtungen. Beim Graphit haben wir zwar innerhalb der Schichten starke kovalente Bindungen, aber zwischen den Schichten wirken nur vergleichsweise schwache Van-der-Waals-Kräfte. Die Schichten können deshalb leicht übereinandergleiten und sich voneinander lösen. Jetzt kennen wir den Grund für die unterschiedliche Härte.
 
@@ -81,7 +81,7 @@ Dieses Diagramm, in der Wissenschaft P-T-Diagramm genannt (aus dem Englischen «
   </div>
   <output class="gd-phase-result" id="gd-phase-result" aria-live="polite"><span class="gd-phase-indicator"></span><strong>Diamant</strong> ist unter diesen Bedingungen thermodynamisch stabil.</output>
   <div class="gd-phase-actions"><button id="gd-surface" class="gd-chip">Erdoberfläche</button><button id="gd-mantle" class="gd-chip">Beispiel Erdmantel</button></div>
-  <figcaption>Vereinfachtes Gleichgewichtsphasendiagramm für Graphit und Diamant; weitere Kohlenstoffphasen sind nicht dargestellt. Durchgezogen: experimentell bestimmte Phasengrenze nach Kennedy &amp; Kennedy (1976). Gestrichelt: schematische Annäherung ausserhalb des Messbereichs. Sie beschreibt Stabilität, nicht automatisch die Geschwindigkeit einer Umwandlung.</figcaption>
+  <figcaption>Vereinfachtes Gleichgewichtsphasendiagramm für Graphit und Diamant; weitere Kohlenstoffphasen sind nicht dargestellt. Durchgezogen: experimentell bestimmte Phasengrenze nach Kennedy &amp; Kennedy (1976). Gestrichelt: schematische Annäherung ausserhalb des Messbereichs. </figcaption>
 </figure>
 
 
